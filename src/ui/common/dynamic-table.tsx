@@ -291,7 +291,7 @@ export class DynamicTable extends React.Component<
     const start = totalRows === 0 ? 0 : page * PAGE_SIZE + 1;
     const end = Math.min(totalRows, (page + 1) * PAGE_SIZE);
     const buttonClassName =
-      "px-3 py-1 rounded-smaller bg-primary-first text-white hover:bg-secondary-second hover:text-primary-first transition-all disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-primary-first disabled:hover:text-white";
+      "px-3 py-1 rounded-smaller bg-primary-first text-white hover:bg-secondary-second hover:text-primary-first cursor-pointer transition-all disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-primary-first disabled:hover:text-white";
 
     return (
       <div className="flex items-center justify-center gap-3 py-2 border-t border-primary-first shrink-0">
@@ -302,7 +302,7 @@ export class DynamicTable extends React.Component<
         >
           Previous
         </button>
-        <span className="text-14px whitespace-nowrap">
+        <span className="text-14px whitespace-nowrap cursor-default">
           {start}–{end} of {totalRows}
         </span>
         <button
